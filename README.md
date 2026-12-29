@@ -50,6 +50,8 @@ Stack-chan / ｽﾀｯｸﾁｬﾝ.
 - [M5Unified StackChan Radiko](https://github.com/robo8080/M5Unified_StackChan_Radiko) - Radiko streaming player firmware for Stack-chan.
 - [Stack-chan bit](https://github.com/akita11/Stack-chan_bit) - micro:bit integration for Stack-chan.
 - [SDU AI StackChan2](https://github.com/NoRi-230401/SDU-AI_StackChan2) - SD-updatable variant of AI StackChan2.
+- [Stack-chan Go](https://github.com/alterdaemon/stack-chan-go) - CoreS3 Stack-chan firmware with ChatGPT subscription based personalized voice conversations, optional spoken interruption and other improvements
+
 ## Software
 
 - [Scratch with Stack-chan](https://protopedia.net/prototype/4967) - Scratch-based interaction project for Stack-chan.
